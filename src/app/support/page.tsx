@@ -20,7 +20,7 @@ const FAQS = [
   },
   {
     q: 'What are the commission rates?',
-    a: 'Individual affiliates earn 10% on qualifying student subscriptions, and School affiliates earn 15% on qualifying school subscriptions. Custom rates may also be configured by the KSCHOOLMATE Admin team.',
+    a: 'Both Individual and School affiliates earn a standard 10% commission on qualifying subscriptions. Custom rates may also be configured by the KSCHOOLMATE Admin team.',
   },
   {
     q: 'What is the minimum withdrawal amount?',

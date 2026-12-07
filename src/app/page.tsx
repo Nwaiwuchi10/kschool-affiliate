@@ -404,7 +404,7 @@ export default function AffiliateLandingPage() {
                     <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-[#f5d588] mb-2">
                       ✦ SCHOOL RATE
                     </p>
-                    <p className="font-display text-4xl font-extrabold text-white mb-1">15%</p>
+                    <p className="font-display text-4xl font-extrabold text-white mb-1">10%</p>
                     <p className="text-xs text-[#c5e2da]">School referrals</p>
                   </div>
                 </div>

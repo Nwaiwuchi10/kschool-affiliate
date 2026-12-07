@@ -151,8 +151,8 @@ export default function CommissionsPage() {
                 How your commissions are calculated
               </h2>
               <p className="text-[13px] text-[#455e59] mt-0.5">
-                Standard rates are <strong>10%</strong> on qualifying student subscriptions and{' '}
-                <strong>15%</strong> on qualifying school plans. Commissions appear automatically once a referred payment is verified.
+                Standard rate is <strong>10%</strong> on qualifying student subscriptions and{' '}
+                <strong>10%</strong> on qualifying school plans. Commissions appear automatically once a referred payment is verified.
               </p>
             </div>
           </div>

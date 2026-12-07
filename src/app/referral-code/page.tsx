@@ -110,7 +110,7 @@ export default function ReferralCodePage() {
               <div className="flex items-center justify-between text-[13px]">
                 <span className="text-[#b6f0da]">Commission Rate</span>
                 <span className="font-heading font-bold text-[18px] text-white">
-                  {affiliate?.commissionRate ?? (affiliate?.affiliateType === 'school' ? 15 : 10)}%
+                  {affiliate?.commissionRate ?? 10}%
                 </span>
               </div>
               <div className="h-px bg-[#1c524c]" />
