@@ -662,7 +662,9 @@ export default function EarningsWithdrawalsPage() {
 
                 <div className="bg-[#f8f1dd] rounded-lg px-3 py-2.5 flex items-center gap-2 text-xs text-[#674f22]">
                   <ShieldCheck className="w-4 h-4 shrink-0" />
-                  <span>The administrator will review this request before any payout is processed.</span>
+                  <span>
+                    Payouts are processed manually: a KSCHOOLMATE administrator reviews, approves, and sends the bank transfer directly to your account.
+                  </span>
                 </div>
 
                 <div className="flex items-center gap-2.5">
@@ -696,7 +698,7 @@ export default function EarningsWithdrawalsPage() {
                     Request Submitted
                   </h3>
                   <p className="text-xs text-[#46615c] mt-1">
-                    Your withdrawal request has been received and is pending administrator review.
+                    Your withdrawal request has been received. A KSCHOOLMATE administrator will review, approve, and transfer the funds manually to your bank account.
                   </p>
                 </div>
                 <div className="bg-[#f3f8f5] rounded-xl p-3.5 text-xs space-y-1.5 text-left">
@@ -778,6 +780,20 @@ export default function EarningsWithdrawalsPage() {
                 <span className="text-[#46615c]">Status</span>
                 <StatusBadge status={selectedWithdrawal.status} />
               </div>
+              <div className="py-2 flex justify-between">
+                <span className="text-[#46615c]">Payout Method</span>
+                <span className="font-bold text-[#112f2b]">
+                  {selectedWithdrawal.payoutMethod || 'Manual Bank Transfer'}
+                </span>
+              </div>
+              {selectedWithdrawal.paymentReference && (
+                <div className="py-2 flex justify-between">
+                  <span className="text-[#46615c]">Transfer Reference</span>
+                  <span className="font-mono font-bold text-[#0f655e]">
+                    {selectedWithdrawal.paymentReference}
+                  </span>
+                </div>
+              )}
               {selectedWithdrawal.adminNote && (
                 <div className="py-2">
                   <p className="text-[#46615c] mb-0.5">Administrator Note</p>

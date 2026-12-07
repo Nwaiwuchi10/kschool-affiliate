@@ -91,8 +91,11 @@ export interface AffiliateWithdrawalItem {
   bankName: string;
   accountName: string;
   accountNumber: string;
-  status: 'Pending' | 'Processing' | 'Paid' | 'Rejected';
+  status: 'Pending' | 'Approved' | 'Processing' | 'Paid' | 'Rejected';
+  payoutMethod?: string;
+  paymentReference?: string;
   adminNote?: string;
+  approvedAt?: string;
   processedAt?: string;
   createdAt: string;
 }
